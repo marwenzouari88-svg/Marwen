@@ -1,0 +1,6 @@
+{
+  "name": "مساحتي",
+  "description": "مساحة شخصية وخاصة لتدوين يومياتك وأفكارك، متابعة أهدافك وعاداتك، وحفظ ما يهمك بأمان وخصوصية على جهازك.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
